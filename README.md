@@ -1,6 +1,6 @@
 # Few-Shot and Zero-Shot LLM Classification of Financial Relief Proxy Labels Under Cross-Product Domain Shift in CFPB Complaints
 
-**Sarthak Hans** — Department of Computer Science, Florida Atlantic University
+**Sarthak Hans** — Department of Electrical Engineering and Computer Science, Florida Atlantic University
 
 ---
 
